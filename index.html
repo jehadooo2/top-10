@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>لعبة التوب 10</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <h1>🎮 لعبة التوب 10</h1>
+    
+    <button id="startBtn">ابدأ اللعبة</button>
+    <p id="timer">05:00</p>
+    
+    <!-- هذا المكان تظهر فيه الأسئلة -->
+    <div id="questionsContainer" style="display:none;"></div>
+
+    <button id="submitBtn" style="display:none;">إرسال الإجابات</button>
+    <button id="finishBtn" style="display:none;">انتهيت</button>
+
+    <div id="results" style="display:none;">
+      <h2>النتائج</h2>
+      <p id="score"></p>
+      <p id="timeTaken"></p>
+    </div>
+  </div>
+
+  <!-- ملف JS يكون آخر شيء -->
+  <script src="script.js"></script>
+</body>
+</html>
